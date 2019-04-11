@@ -6,10 +6,10 @@ MBOOG 文档
 
 # 快速开始
 
-* [文件配置](config/index)
-* [生成文件](generator/index)
-* [对象介绍](objects/index)
-* [API介绍](api/index)
+* [文件配置](https://github.com/liyiorg/mboog/wiki/config/index)
+* [生成文件](https://github.com/liyiorg/mboog/wiki/generator/index)
+* [对象介绍](https://github.com/liyiorg/mboog/wiki/objects/index)
+* [API介绍](https://github.com/liyiorg/mboog/wiki/api/index)
 
 # 示例
-  [demo](demo/index)
+  [demo](https://github.com/liyiorg/mboog/wiki/demo/index)
