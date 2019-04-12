@@ -95,7 +95,7 @@ age > 30 AND NAME LIKE '王%'
 public void testSelectByExample() {
     EmployeeExample employeeExample = new EmployeeExample();
     employeeExample
-            .excludeColumns(    // 包含以下列
+            .includeColumns(    // 包含以下列
                     EmployeeExample.C.NAME,
                     EmployeeExample.C.AGE,
                     EmployeeExample.C.BIRTHDAY)
