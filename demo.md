@@ -33,9 +33,9 @@ public void testSelectByPrimaryKey() {
     Assert.notNull(employee, "employee not exists");
 }
 ```
-> SELECT *
-> FROM employee
-> WHERE id = 'employeeId'
+> SELECT * 
+> FROM employee 
+> WHERE id = 'employeeId' 
 
 ## selectByPrimaryKeyWithColumns
 根据主键查找返回包含指定字段数据的Model
