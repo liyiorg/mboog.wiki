@@ -33,9 +33,12 @@ public void testSelectByPrimaryKey() {
     Assert.notNull(employee, "employee not exists");
 }
 ```
-> SELECT * 
-> FROM employee 
-> WHERE id = 'employeeId' 
+
+```SQL
+SELECT * 
+FROM employee 
+WHERE id = 'employeeId' 
+```
 
 ## selectByPrimaryKeyWithColumns
 根据主键查找返回包含指定字段数据的Model
@@ -52,7 +55,7 @@ public void testSelectByPrimaryKeyWithColumns() {
     Assert.notNull(employee, "employee not exists");
 }
 ```
-对应SQL
+
 ```SQL
 SELECT age,department_name,since_year,is_active
 FROM employee
@@ -75,7 +78,7 @@ public void testSelectByExampleBase() {
     Assert.isTrue(list.size() > 0, "no data");
 }
 ```
-对应SQL
+
 ```SQL
 SELECT *
 FROM employee
@@ -84,7 +87,6 @@ WHERE
 age > 30 AND NAME LIKE '王%'
 )
 ```
-
 
 ## selectByExample复杂查询
 根据条件查找返回List	 
@@ -118,7 +120,7 @@ public void testSelectByExample() {
     Assert.isTrue(list.size() > 0, "no data");
 }
 ```
-对应SQL
+
 ```SQL
 SELECT name,age,birthday
 FROM employee
